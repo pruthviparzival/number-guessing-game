@@ -1,69 +1,32 @@
-# Task Tracker CLI
+# Number Guessing Game
 
-This is a simple command-line interface (CLI) task management application built with Node.js. It allows you to add, list, mark, update, and delete tasks.
-This project fulfills the requirements of a basic Task Tracker CLI challenge on [roadmap.sh](https://roadmap.sh/projects/task-tracker) by providing essential task management functionalities through command-line interactions.
+This is a command-line number guessing game built with Node.js. The program challenges a player to guess a randomly generated number between 1 and 100 within a limited number of attempts,which is determined by the chosen difficulty level.
+This project was created as a solution to [roadmap.sh](https://roadmap.sh/projects/number-guessing-game)
 
-## Features
 
-* Reads and writes task data to **Tasks.json**.
-* Provides functions for adding, updating, marking, deleting, and listing tasks.
-* Uses **process.argv** to handle command-line arguments and execute the corresponding functions.
-* Uses the **readline** module to handle user input.
 
 ## Prerequisites
 
-* **Node.js** (version 14 or higher recommended) and **npm** (Node Package Manager) installed on your system.
+* You need to have Node.js installed on your system to run this application.
 
-## Installation
 
-1.  **Clone the repository** (if you have the code in a repository):
-    ```bash
-    git clone <https://github.com/pruthviparzival/Task-Tracker-CLI>
-    cd <https://github.com/pruthviparzival/Task-Tracker-CLI>
+## Running the code
+
+1.  **Save the file:** Create a new file named `index.js` and copy the code into it.
+2.  **Open your terminal:** Navigate to the directory where you saved the `index.js` file.
+3.  **Run the game:** Execute the following command:
+     ```bash
+    node index.js
     ```
 
-2.  **Navigate to the project directory** (if you downloaded the code directly).
+## How to play
 
-## Usage
+Upon starting the game, you will be prompted to select a difficulty level.
+1.  **Select a Difficulty:** Choose from one of the 3 options:
+* 1. **Easy:** 10 chances to guess.
+* 2. **Medium:** 5 chances to guess.
+* 3. **Hard:** 3 chances to guess.
 
-Open your terminal or command prompt and navigate to the project directory. You can then use the following commands:
-
-* **`add <task_description>`:** Adds a new task.
-    ```bash
-    node index.js add "Buy groceries"
-    node index.js add "Finish coding challenge"
-    ```
-
-* **`list [status]`:** Lists all tasks. Optionally, you can specify a status to filter the list.
-    * List all tasks:
-        ```bash
-        node index.js list
-        ```
-    * List tasks with "todo" status:
-        ```bash
-        node index.js list todo
-        ```
-    * List tasks with "in-progress" status:
-        ```bash
-        node index.js list "in-progress"
-        ```
-    * List tasks with "done" status:
-        ```bash
-        node index.js list done
-        ```
-
-* **`mark <new_status> <task_id>`:** Updates the status of a task. The `<new_status>` can be either `in-progress` or `done`. The `<task_id>` is the unique ID of the task you want to mark.
-    ```bash
-    node index.js mark "in-progress" 1
-    node index.js mark done 2
-    ```
-
-* **`update <task_id> <new_description>`:** Updates the description of an existing task.
-    ```bash
-    node index.js update 1 "Buy fresh groceries"
-    ```
-
-* **`delete <task_id>`:** Deletes a task with the specified ID.
-    ```bash
-    node index.js delete 3
-    ```
+2.  **Start Guessing:** Once you select a level,the game will begin, and you will be asked to enter a number.
+3.  **Receive Feedback:** The program will tell you if your guess is too high or too low, helping you to narrow down the correct answer.
+4.  **Win or lose:** The game ends when either guess the coreect number or run out of chances.
